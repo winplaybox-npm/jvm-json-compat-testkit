@@ -24,7 +24,7 @@ jobs:
       - name: Upload bundle to the Central Portal
         run: |
           cd build/staging-deploy
-          find . -type f \( -name '*.md5' -o -name '*.sha1' -o -name 'maven-metadata*' \) -delete
+          find . -type f \( -name '*.md5' -o -name '*.sha1' -o -name '*.sha256*' -o -name '*.sha512*' -o -name 'maven-metadata*' \) -delete
           for f in $(find . -type f ! -name '*.asc'); do md5sum "$f" | cut -d' ' -f1 > "$f.md5"; sha1sum "$f" | cut -d' ' -f1 > "$f.sha1"; done
           zip -qr ../bundle.zip .
           curl --fail-with-body -sS -X POST \
