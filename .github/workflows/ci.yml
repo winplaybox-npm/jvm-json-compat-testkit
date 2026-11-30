@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/dependency-review-action@v4
+      - uses: actions/dependency-review-action@v5
   automerge:
     needs: [build]
     if: github.event_name == 'pull_request' && github.actor == 'dependabot[bot]'
