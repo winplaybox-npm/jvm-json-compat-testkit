@@ -16,19 +16,19 @@ japicmp and Revapi check binary API compatibility, and JSON Schema validators ch
 
 | Module | Artifact |
 | --- | --- |
-| Core, serializer-independent | `io.github.winplaybox-npm:jvm-json-compat-testkit:0.1.0` |
-| Jackson 2.x adapter | `io.github.winplaybox-npm:jvm-json-compat-testkit-jackson:0.1.0` |
-| kotlinx.serialization adapter | `io.github.winplaybox-npm:jvm-json-compat-testkit-kotlinx:0.1.0` |
+| Core, serializer-independent | `io.github.winplaybox:jvm-json-compat-testkit:0.1.0` |
+| Jackson 2.x adapter | `io.github.winplaybox:jvm-json-compat-testkit-jackson:0.1.0` |
+| kotlinx.serialization adapter | `io.github.winplaybox:jvm-json-compat-testkit-kotlinx:0.1.0` |
 
 ```kotlin
 dependencies {
-    testImplementation("io.github.winplaybox-npm:jvm-json-compat-testkit-jackson:0.1.0")
+    testImplementation("io.github.winplaybox:jvm-json-compat-testkit-jackson:0.1.0")
 }
 ```
 
 ```xml
 <dependency>
-  <groupId>io.github.winplaybox-npm</groupId>
+  <groupId>io.github.winplaybox</groupId>
   <artifactId>jvm-json-compat-testkit-jackson</artifactId>
   <version>0.1.0</version>
   <scope>test</scope>

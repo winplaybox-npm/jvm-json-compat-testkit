@@ -11,7 +11,7 @@
     </properties>
     <dependencies>
         <dependency>
-            <groupId>io.github.winplaybox-npm</groupId>
+            <groupId>io.github.winplaybox</groupId>
             <artifactId>jvm-json-compat-testkit-jackson</artifactId>
             <version>${compat.version}</version>
             <scope>test</scope>
